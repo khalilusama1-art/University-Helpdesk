@@ -1,0 +1,277 @@
+[
+  {
+    "chunk_id": 1,
+    "text": "NORTHSTAR UNIVERSITY\nStudent Attendance Policy\nDEMO DOCUMENT — FICTIONAL UNIVERSITY POLICIES\nFor RAG prototype development and testing only. Replace with approved institutional documents before real-world\nuse.\n1. Purpose\nThis sample policy explains attendance expectations for students enrolled at Northstar University.\n2. Scope\nThis policy applies to undergraduate and postgraduate students in classroom, laboratory, studio and other\nscheduled teaching activities, unless a programme-specific rule approved by the University states otherwise.\n3. Attendance expectation\nStudents are expected to attend all scheduled learning activities and arrive on time. Attendance may be\nrecorded by the instructor or an approved electronic system.\n4. Minimum attendance",
+    "metadata": {
+      "filename": "01_Attendance_Policy.pdf",
+      "page": 1,
+      "chunk_id": 1,
+      "start_index": 0,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 2,
+    "text": "recorded by the instructor or an approved electronic system.\n4. Minimum attendance\nFor this demonstration policy, students should attend at least 75% of scheduled sessions in each course. A\nprogramme may set a higher requirement where professional, clinical, laboratory or accreditation requirements\napply.\n5. Absence reporting\nA student who is absent should notify the course instructor or designated academic office as soon as reasonably\npossible and follow the published process for submitting supporting documents.\n6. Medical or exceptional circumstances\nRequests for consideration due to illness or exceptional circumstances should be submitted with relevant\nsupporting evidence. Submission does not automatically guarantee approval.\n7. Attendance records and corrections",
+    "metadata": {
+      "filename": "01_Attendance_Policy.pdf",
+      "page": 1,
+      "chunk_id": 2,
+      "start_index": 674,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 3,
+    "text": "supporting evidence. Submission does not automatically guarantee approval.\n7. Attendance records and corrections\nStudents should review attendance records regularly and report a suspected error to the course instructor within\nfive working days of the relevant class, where practicable.\n8. Consequences\nStudents who do not meet the applicable attendance requirement may be referred to the academic department\nand may become ineligible for an assessment where the approved programme rules provide for that outcome.\n9. Questions\nStudents should contact their academic department or the Registrar's Office for clarification. This is a fictional\ntraining document and is not an official university regulation.\nNorthstar University | Sample RAG Knowledge Base | Version 1.0",
+    "metadata": {
+      "filename": "01_Attendance_Policy.pdf",
+      "page": 1,
+      "chunk_id": 3,
+      "start_index": 1338,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 4,
+    "text": "NORTHSTAR UNIVERSITY\nTuition Fees and Payments Policy\nDEMO DOCUMENT — FICTIONAL UNIVERSITY POLICIES\nFor RAG prototype development and testing only. Replace with approved institutional documents before real-world\nuse.\n1. Purpose\nThis sample policy describes general tuition fee payment and account procedures at Northstar University.\n2. Fee information\nTuition and other charges are published by the Finance Office for each academic year. The student's fee\nstatement is the primary reference for the amount payable and the applicable due date.\n3. Payment deadlines\nStudents should pay fees by the deadline shown on their fee statement or official university notice. Where\ninstalments are permitted, the instalment dates and amounts will be stated in the approved payment schedule.\n4. Payment methods",
+    "metadata": {
+      "filename": "02_Fees_Policy.pdf",
+      "page": 1,
+      "chunk_id": 4,
+      "start_index": 0,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 5,
+    "text": "instalments are permitted, the instalment dates and amounts will be stated in the approved payment schedule.\n4. Payment methods\nPayments should be made only through payment channels officially approved and published by the Finance\nOffice. Students should retain transaction receipts until the payment appears on their university account.\n5. Late payment\nA late payment may result in an administrative hold or other action only where permitted by the University's\napproved fee schedule and applicable rules. Students should contact Finance promptly if they anticipate\ndifficulty meeting a deadline.\n6. Scholarships and sponsorships\nScholarship or sponsor awards are applied according to the award letter and the University's approved",
+    "metadata": {
+      "filename": "02_Fees_Policy.pdf",
+      "page": 1,
+      "chunk_id": 5,
+      "start_index": 671,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 6,
+    "text": "6. Scholarships and sponsorships\nScholarship or sponsor awards are applied according to the award letter and the University's approved\nprocedures. Students remain responsible for checking their account and resolving any unpaid balance.\n7. Refund requests\nRefund eligibility, deductions and processing times are governed by the refund schedule published for the\nrelevant academic year. Students must submit requests through the Finance Office's designated process.\n8. Disputes and corrections\nA student who believes a charge or payment has been recorded incorrectly should submit the fee statement and\nsupporting evidence to the Finance Office.\n9. Questions\nContact the Finance Office using the details published on the official university website. This is a fictional",
+    "metadata": {
+      "filename": "02_Fees_Policy.pdf",
+      "page": 1,
+      "chunk_id": 6,
+      "start_index": 1269,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 7,
+    "text": "9. Questions\nContact the Finance Office using the details published on the official university website. This is a fictional\ntraining document, not an official fee schedule.\nNorthstar University | Sample RAG Knowledge Base | Version 1.0",
+    "metadata": {
+      "filename": "02_Fees_Policy.pdf",
+      "page": 1,
+      "chunk_id": 7,
+      "start_index": 1913,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 8,
+    "text": "NORTHSTAR UNIVERSITY\nExaminations and Assessment Policy\nDEMO DOCUMENT — FICTIONAL UNIVERSITY POLICIES\nFor RAG prototype development and testing only. Replace with approved institutional documents before real-world\nuse.\n1. Purpose\nThis sample policy sets out general expectations for examinations and assessments at Northstar University.\n2. Scope\nIt applies to centrally scheduled examinations and, where adopted by a department, other formal assessments.\nCourse outlines and approved programme regulations provide assessment-specific requirements.\n3. Examination timetable\nStudents are responsible for checking the published examination timetable, venue and permitted materials\nbefore the examination period.\n4. Identification and arrival",
+    "metadata": {
+      "filename": "03_Examinations_Policy.pdf",
+      "page": 1,
+      "chunk_id": 8,
+      "start_index": 0,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 9,
+    "text": "before the examination period.\n4. Identification and arrival\nStudents must bring valid university identification and arrive at the examination venue before the published start\ntime. Late admission is subject to the examination instructions issued for that assessment.\n5. Permitted materials and devices\nOnly materials and devices expressly permitted by the examination instructions may be used. Mobile phones,\nsmart watches and other communication devices must be handled as directed by invigilators.\n6. Academic integrity\nPlagiarism, collusion, impersonation, unauthorized assistance, access to prohibited materials and other forms of\nacademic misconduct are prohibited and may be referred for investigation under the University's academic\nintegrity procedures.\n7. Illness or absence",
+    "metadata": {
+      "filename": "03_Examinations_Policy.pdf",
+      "page": 1,
+      "chunk_id": 9,
+      "start_index": 678,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 10,
+    "text": "academic misconduct are prohibited and may be referred for investigation under the University's academic\nintegrity procedures.\n7. Illness or absence\nA student unable to attend an examination due to illness or exceptional circumstances should notify the\ndesignated academic office promptly and submit a formal request with supporting evidence under the published\nprocess.\n8. Examination conduct\nStudents must follow invigilator instructions, avoid disturbing others and remain in the examination room only as\npermitted by the examination rules.\n9. Results and review\nResults are released through the University's approved channel. Requests for review, rechecking or appeal\nmust follow the published deadlines and procedures.\n10. Questions",
+    "metadata": {
+      "filename": "03_Examinations_Policy.pdf",
+      "page": 1,
+      "chunk_id": 10,
+      "start_index": 1314,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 11,
+    "text": "must follow the published deadlines and procedures.\n10. Questions\nContact the Examinations Office or academic department. This is a fictional training document; actual\nassessment rules may differ.",
+    "metadata": {
+      "filename": "03_Examinations_Policy.pdf",
+      "page": 1,
+      "chunk_id": 11,
+      "start_index": 1986,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 12,
+    "text": "Northstar University | Sample RAG Knowledge Base | Version 1.0",
+    "metadata": {
+      "filename": "03_Examinations_Policy.pdf",
+      "page": 2,
+      "chunk_id": 12,
+      "start_index": 0,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 13,
+    "text": "NORTHSTAR UNIVERSITY\nLibrary Use Policy\nDEMO DOCUMENT — FICTIONAL UNIVERSITY POLICIES\nFor RAG prototype development and testing only. Replace with approved institutional documents before real-world\nuse.\n1. Purpose\nThis sample policy explains how students and other authorized users may use the Northstar University Library.\n2. Membership\nCurrently enrolled students and eligible staff may use library services after completing the registration process.\nUsers must present valid university identification when requested.\n3. Borrowing\nBorrowing eligibility, loan periods and item limits are determined by the Library and may vary by user category\nand material type. Users should check their library account for due dates.\n4. Renewals and returns",
+    "metadata": {
+      "filename": "04_Library_Policy.pdf",
+      "page": 1,
+      "chunk_id": 13,
+      "start_index": 0,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 14,
+    "text": "and material type. Users should check their library account for due dates.\n4. Renewals and returns\nEligible items may be renewed before the due date if no hold or other restriction applies. Items must be returned\nor renewed through an approved library service.\n5. Overdue and lost items\nOverdue charges, replacement costs and any appeal process are governed by the current library schedule.\nUsers should promptly report lost or damaged materials.\n6. Conduct and facilities\nUsers must respect quiet study areas, keep shared spaces clean, protect library property and follow staff\ninstructions. Food, drink and group discussion are permitted only in designated areas.\n7. Electronic resources\nLicensed databases, e-books and journals are for authorized educational and research use. Users must not",
+    "metadata": {
+      "filename": "04_Library_Policy.pdf",
+      "page": 1,
+      "chunk_id": 14,
+      "start_index": 645,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 15,
+    "text": "7. Electronic resources\nLicensed databases, e-books and journals are for authorized educational and research use. Users must not\nshare credentials, systematically download content or breach licence terms.\n8. Accessibility and assistance\nUsers who need accessible materials or research assistance should contact library staff. The Library will explain\navailable services and request procedures.\n9. Questions\nContact the University Library help desk. This is a fictional training document and does not replace the Library's\ncurrent rules.\nNorthstar University | Sample RAG Knowledge Base | Version 1.0",
+    "metadata": {
+      "filename": "04_Library_Policy.pdf",
+      "page": 1,
+      "chunk_id": 15,
+      "start_index": 1311,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 16,
+    "text": "NORTHSTAR UNIVERSITY\nStudent Hostel Policy\nDEMO DOCUMENT — FICTIONAL UNIVERSITY POLICIES\nFor RAG prototype development and testing only. Replace with approved institutional documents before real-world\nuse.\n1. Purpose\nThis sample policy describes general residential expectations for students living in Northstar University\naccommodation.\n2. Eligibility and allocation\nHostel accommodation is subject to eligibility, availability and the published application process. Allocation does\nnot become final until confirmed by the authorized accommodation office.\n3. Check-in and identification\nResidents must complete registration, provide required documents and follow the check-in instructions.\nResidents should carry their university identification while on hostel premises.\n4. Residence conduct",
+    "metadata": {
+      "filename": "05_Hostel_Policy.pdf",
+      "page": 1,
+      "chunk_id": 16,
+      "start_index": 0,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 17,
+    "text": "Residents should carry their university identification while on hostel premises.\n4. Residence conduct\nResidents must respect other occupants, hostel staff and university property. Harassment, violence,\nintimidation, illegal activity and deliberate damage are prohibited.\n5. Visitors\nVisitors must register and comply with visiting hours, access controls and any restrictions communicated by\nhostel management. Overnight guests are not permitted unless formally authorized.\n6. Safety and security\nResidents must not tamper with fire alarms, extinguishers, access systems or safety equipment. Hazards,\nmaintenance issues and security concerns should be reported promptly.\n7. Cleanliness and facilities",
+    "metadata": {
+      "filename": "05_Hostel_Policy.pdf",
+      "page": 1,
+      "chunk_id": 17,
+      "start_index": 691,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 18,
+    "text": "maintenance issues and security concerns should be reported promptly.\n7. Cleanliness and facilities\nResidents are responsible for keeping rooms and shared facilities reasonably clean and using equipment\nresponsibly. Waste must be disposed of in designated areas.\n8. Fees and vacating\nAccommodation charges, deposits, refunds and notice requirements are set out in the applicable\naccommodation offer and fee schedule. Residents must follow the official checkout and key-return process.\n9. Complaints and support\nResidents may raise concerns with the hostel warden or accommodation office using the published process.\nUrgent safety concerns should be reported immediately to campus security or emergency services.\n10. Questions",
+    "metadata": {
+      "filename": "05_Hostel_Policy.pdf",
+      "page": 1,
+      "chunk_id": 18,
+      "start_index": 1291,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 19,
+    "text": "Urgent safety concerns should be reported immediately to campus security or emergency services.\n10. Questions\nContact the Accommodation Office. This is a fictional training document, not an official residential contract.\nNorthstar University | Sample RAG Knowledge Base | Version 1.0",
+    "metadata": {
+      "filename": "05_Hostel_Policy.pdf",
+      "page": 1,
+      "chunk_id": 19,
+      "start_index": 1907,
+      "access_level": "student"
+    }
+  },
+  {
+    "chunk_id": 20,
+    "text": "NORTHSTAR UNIVERSITY\nSTAFF-ONLY: Faculty Guideline\nDEMO DOCUMENT — FICTIONAL UNIVERSITY POLICIES\nFor RAG prototype development and testing only. Replace with approved institutional documents before real-world\nuse.\nSTAFF-ONLY SAMPLE — Access must be restricted in the chatbot application; hiding this document's content\nthrough prompting alone is not security.\nCONFIDENTIALITY NOTICE\nInternal demonstration material intended only for authorized faculty and academic staff. Do not distribute to\nstudents or external parties.\n1. Purpose and audience\nThis sample guideline supports faculty members in consistent course delivery, assessment administration,\nstudent support and academic record management at Northstar University.\n2. Course information",
+    "metadata": {
+      "filename": "06_Staff_Only_Faculty_Guideline.pdf",
+      "page": 1,
+      "chunk_id": 20,
+      "start_index": 0,
+      "access_level": "staff"
+    }
+  },
+  {
+    "chunk_id": 21,
+    "text": "student support and academic record management at Northstar University.\n2. Course information\nFaculty should publish the approved course outline, learning outcomes, assessment methods, office hours and\nrequired learning resources through the University's designated learning platform before teaching begins.\n3. Attendance administration\nFaculty should record attendance accurately, use the approved attendance system and refer disputed records to\nthe designated academic office. Medical or exceptional absence requests must be handled through the\npublished institutional process.\n4. Assessment design\nAssessments should align with approved learning outcomes and use transparent criteria. Faculty should retain\nassessment briefs, marking rubrics and moderation records in approved university systems.",
+    "metadata": {
+      "filename": "06_Staff_Only_Faculty_Guideline.pdf",
+      "page": 1,
+      "chunk_id": 21,
+      "start_index": 652,
+      "access_level": "staff"
+    }
+  },
+  {
+    "chunk_id": 22,
+    "text": "assessment briefs, marking rubrics and moderation records in approved university systems.\n5. Examination security\nDraft and final examination materials must be handled through authorized channels, access restricted to\npersonnel with a legitimate role, and stored securely. Suspected disclosure or compromise must be escalated\nimmediately to the Examinations Office.\n6. Marking and moderation\nFaculty should apply published marking criteria consistently, complete moderation where required and submit\nresults by the approved deadline. Changes to submitted grades require documented authorization.\n7. Academic integrity cases\nSuspected misconduct should be documented objectively and referred under the University's approved",
+    "metadata": {
+      "filename": "06_Staff_Only_Faculty_Guideline.pdf",
+      "page": 1,
+      "chunk_id": 22,
+      "start_index": 1362,
+      "access_level": "staff"
+    }
+  },
+  {
+    "chunk_id": 23,
+    "text": "7. Academic integrity cases\nSuspected misconduct should be documented objectively and referred under the University's approved\nacademic integrity process. Faculty should not promise a particular outcome or bypass formal review.\n8. Student information and privacy\nPersonal data, grades, accommodations and sensitive student records must be accessed only for legitimate\nacademic duties and shared only with authorized recipients using approved systems.\n9. Student support and referrals",
+    "metadata": {
+      "filename": "06_Staff_Only_Faculty_Guideline.pdf",
+      "page": 1,
+      "chunk_id": 23,
+      "start_index": 1958,
+      "access_level": "staff"
+    }
+  },
+  {
+    "chunk_id": 24,
+    "text": "Faculty should communicate respectfully, maintain appropriate professional boundaries and refer complex\nwelfare, disability, counselling or safeguarding matters to the designated university service.\n10. Records and retention\nCourse files, attendance evidence, assessment records and moderation documents should be maintained in\napproved repositories according to the University's records-retention schedule.\n11. Escalation\nOperational questions should be raised with the department chair or academic administration. Security\nincidents, data breaches and examination integrity concerns must be escalated through the relevant formal\nchannel.\n12. Status\nThis is a fictional internal training guideline. It is not an approved policy and must not be relied upon as a real\nuniversity procedure.",
+    "metadata": {
+      "filename": "06_Staff_Only_Faculty_Guideline.pdf",
+      "page": 2,
+      "chunk_id": 24,
+      "start_index": 0,
+      "access_level": "staff"
+    }
+  },
+  {
+    "chunk_id": 25,
+    "text": "12. Status\nThis is a fictional internal training guideline. It is not an approved policy and must not be relied upon as a real\nuniversity procedure.\nNorthstar University | Sample RAG Knowledge Base | Version 1.0",
+    "metadata": {
+      "filename": "06_Staff_Only_Faculty_Guideline.pdf",
+      "page": 2,
+      "chunk_id": 25,
+      "start_index": 640,
+      "access_level": "staff"
+    }
+  }
+]

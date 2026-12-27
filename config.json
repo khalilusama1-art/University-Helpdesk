@@ -1,0 +1,7 @@
+{
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimensions": 384,
+    "total_chunks": 25,
+    "chunk_size": 800,
+    "chunk_overlap": 150
+}
